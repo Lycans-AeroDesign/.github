@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/f7b913ba-6b5c-4e21-a330-5218f09e3d46" width="180" alt="Lycans Team Logo"/>
+<img src="https://github.com/user-attachments/assets/39a4867d-08d9-44e1-b228-465df8dd5098" width="200" alt="Lycans Team Logo"/>
 
 # Lycans AeroDesign
 
